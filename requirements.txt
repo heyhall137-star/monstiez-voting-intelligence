@@ -1,0 +1,9 @@
+httpx
+pydantic
+pydantic-settings
+python-dotenv
+supabase
+tenacity
+orjson
+beautifulsoup4
+lxml

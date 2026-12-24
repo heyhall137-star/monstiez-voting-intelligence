@@ -1,0 +1,1029 @@
+{
+  "type": "object",
+  "fields": {
+    "data": {
+      "type": "array",
+      "length": 10,
+      "items": [
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "NoneType"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "NoneType"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "fields": {
+            "voteCode": {
+              "type": "str"
+            },
+            "voteName": {
+              "type": "str"
+            },
+            "voteType": {
+              "type": "str"
+            },
+            "status": {
+              "type": "str"
+            },
+            "onAirFlag": {
+              "type": "bool"
+            },
+            "voteImageUrl": {
+              "type": "str"
+            },
+            "event": {
+              "type": "object",
+              "fields": {
+                "eventCode": {
+                  "type": "str"
+                },
+                "name": {
+                  "type": "str"
+                }
+              }
+            },
+            "displayOrder": {
+              "type": "int"
+            },
+            "startTime": {
+              "type": "str"
+            },
+            "endTime": {
+              "type": "str"
+            },
+            "leftDays": {
+              "type": "int"
+            },
+            "voteLimitFlag": {
+              "type": "bool"
+            },
+            "maxParticipation": {
+              "type": "int"
+            },
+            "freeVoteFlag": {
+              "type": "bool"
+            },
+            "maxParticipationFreeVote": {
+              "type": "int"
+            },
+            "maxParticipationPaid": {
+              "type": "int"
+            },
+            "maxParticipationFree": {
+              "type": "int"
+            },
+            "maxParticipationAd": {
+              "type": "int"
+            },
+            "limitPaidFlag": {
+              "type": "bool"
+            },
+            "limitFreeFlag": {
+              "type": "bool"
+            },
+            "limitAdFlag": {
+              "type": "bool"
+            },
+            "limitTotalFlag": {
+              "type": "bool"
+            },
+            "costPaidEnabled": {
+              "type": "bool"
+            },
+            "costPaid": {
+              "type": "int"
+            },
+            "costFreeEnabled": {
+              "type": "bool"
+            },
+            "costFree": {
+              "type": "int"
+            },
+            "costAdEnabled": {
+              "type": "bool"
+            },
+            "costAd": {
+              "type": "int"
+            },
+            "create_date": {
+              "type": "str"
+            }
+          }
+        }
+      ]
+    },
+    "total": {
+      "type": "int"
+    },
+    "currentPage": {
+      "type": "int"
+    },
+    "pageSize": {
+      "type": "int"
+    },
+    "lastPage": {
+      "type": "int"
+    },
+    "prev": {
+      "type": "NoneType"
+    },
+    "next": {
+      "type": "int"
+    }
+  }
+}

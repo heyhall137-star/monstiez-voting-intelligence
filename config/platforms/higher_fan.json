@@ -1,0 +1,72 @@
+
+{
+  "platform": {
+    "id": "higher_fan",
+    "name": "Higher Fan",
+    "enabled": true,
+    "base_url": "https://app-api.higher.fan/api/v1"
+  },
+  "authentication": {
+    "type": "api_key",
+    "key_env": "HIGHER_API_PUBLIC_KEY",
+    "header": "api-public-key"
+  },
+  "defaults": {
+    "headers": {
+      "Accept": "application/json, text/plain, */*",
+      "Accept-Encoding": "gzip",
+      "x-device-name": "Higher",
+      "x-device-platform": "android",
+      "x-device-version": "2.7.5",
+      "User-Agent": "okhttp/4.12.0",
+      "locale": "en",
+      "Connection": "Keep-Alive",
+      "Content-Type": "application/json"
+    }
+  },
+  "endpoints": {
+    "list_events": {
+      "method": "POST",
+      "path": "/voting-event/list",
+      "json": {
+        "filter": {}
+      },
+      "response": {
+        "records_path": "$.data.docs",
+        "pagination": {
+          "type": "page_number",
+          "request": {
+            "page_parameter": "page",
+            "page_size_parameter": "pageSize",
+            "page_size": 100,
+            "start_page": 1
+          },
+          "response": {
+            "records_path": "$.data.docs",
+            "current_page_path": "$.data.paging.currentPage",
+            "last_page_path": "$.data.paging.pageTotal",
+            "total_records_path": "$.data.paging.totalSize"
+          },
+          "limits": {
+            "max_pages": 30
+          }
+        }
+      }
+    },
+    "event_details": {
+      "method": "POST",
+      "path": "/voting-event/details",
+      "response": {
+        "records_path": "$.data"
+      }
+    }
+  },
+  "workflows": {
+    "collect_events": {
+      "list_endpoint": "list_events",
+      "details_endpoint": "event_details",
+      "identifier": "$._id"
+    }
+  },
+  "mappings": {}
+}

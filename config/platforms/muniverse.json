@@ -1,0 +1,127 @@
+
+{
+  "platform": {
+    "id": "muniverse",
+    "name": "Muniverse",
+    "enabled": true,
+    "base_url": "https://api.muniverse.io"
+  },
+
+  "authentication": {
+    "type": "none"
+  },
+
+  "defaults": {
+    "headers": {
+      "Accept": "application/json, text/plain, */*",
+      "Accept-Language": "kr",
+      "Is-Mobile": "true",
+      "Origin": "https://www.muniverse.io",
+      "Referer": "https://www.muniverse.io/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+      "X-Device-Id": "{{MUNIVERSE_DEVICE_ID}}"
+    }
+  },
+
+  "endpoints": {
+    "ongoing_votes": {
+      "method": "GET",
+      "path": "/api/v2/votes",
+      "query": {
+        "status": "ongoing"
+      },
+      "response": {
+        "records_path": "$"
+      }
+    },
+
+    "all_votes": {
+      "method": "GET",
+      "path": "/api/v2/votes",
+      "query": {
+        "status": "all",
+        "page": "{page}",
+        "pageSize": 10
+      },
+      "response": {
+        "records_path": "$.data",
+        "pagination": {
+            "type": "page_number",
+            "request": {
+              "page_parameter": "page",
+              "page_size_parameter": "pageSize",
+              "page_size": 10,
+              "start_page": 1
+            },
+            "response": {
+              "records_path": "$.data",
+              "current_page_path": "$.currentPage",
+              "last_page_path": "$.lastPage",
+              "total_records_path": "$.total"
+            },
+            "limits": {
+              "max_pages": 30
+            }
+        }
+      }
+    },
+
+    "vote_details": {
+      "method": "GET",
+      "path": "/api/v2/votes/{vote_code}",
+      "path_parameters": {
+        "vote_code": "$.voteCode"
+      },
+      "response": {
+        "candidate_path": "$.candidates"
+      }
+    }
+  },
+
+  "workflows": {
+    "collect_votes": {
+      "list_endpoint": "all_votes",
+      "detail_endpoint": "vote_details",
+      "record_identifier": "$.voteCode",
+      "filters": [
+        {
+          "field": "$.status",
+          "operator": "not_equals",
+          "value": "CLOSED"
+        }
+      ],
+      "deduplicate_by": "$.voteCode",
+      "detail_request_delay_ms": 150
+    }
+  },
+
+  "mappings": {
+    "campaign": {
+      "source_id": "$.voteCode",
+      "name": [
+        "$.voteName",
+        "$.title"
+      ],
+      "status": "$.status"
+    },
+
+    "candidate": {
+      "source_id": "$.candidateSeq",
+      "name": [
+        "$.nameEn",
+        "$.name"
+      ],
+      "rank": "$.ranking",
+      "metrics": {
+        "vote_count": {
+          "source": "$.voteCount",
+          "type": "count"
+        },
+        "vote_percentage": {
+          "source": "$.votePercent",
+          "type": "percentage"
+        }
+      }
+    }
+  }
+}

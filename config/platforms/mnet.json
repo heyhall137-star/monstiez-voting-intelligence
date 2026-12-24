@@ -1,0 +1,90 @@
+
+{
+  "platform": {
+    "id": "mnet",
+    "name": "Mnet Plus",
+    "enabled": true,
+    "base_url": "https://api.mnetplus.world"
+  },
+  "authentication": {
+    "type": "none"
+  },
+  "defaults": {
+    "headers": {
+      "Accept": "application/json, text/plain, */*"
+    }
+  },
+  "endpoints": {
+    "vote_tab": {
+      "method": "GET",
+      "path": "/discovery/v2/public/pages/vote-tab/cards",
+      "query": {
+        "platform": "APP"
+      },
+      "response": {
+        "pagination": {
+          "type": "cursor",
+          "request": {
+            "cursor_parameter": "cursor",
+            "start_cursor": null
+          },
+          "response": {
+            "records_path": "$.content",
+            "has_more_path": "$.hasNext",
+            "next_cursor_path": "$.endCursor"
+          },
+          "limits": {
+            "max_pages": 20
+          }
+        }
+      }
+    }
+    ,
+    "vote_options": {
+      "method": "GET",
+      "path": "/vote/v1/public/guest/votes/{template_id}/options",
+      "response": {
+        "structure": "object",
+        "groups_path": "$.groups",
+        "updated_at_path": "$.updatedAt"
+      }
+    },
+    "vote_details": {
+      "method": "GET",
+      "path": "/vote/v1/public/guest/votes/{vote_id}",
+      "response": {
+        "structure": "object"
+      }
+    }
+  },
+"workflows": {
+    "collect_votes": {
+      "list_endpoint": "vote_tab",
+      "records_path": "$.content",
+
+      "filter": {
+        "field": "type",
+        "contains": "VOTE"
+      },
+
+      "identifiers": {
+        "campaign_id_path": "$.id",
+        "template_url_path": "$.link.url",
+        "template_id_pattern": "/([^/]+)$"
+      },
+
+      "details": {
+        "endpoint": "vote_details",
+        "path_parameter": "vote_id"
+      },
+
+      "options": {
+        "endpoint": "vote_options",
+        "path_parameter": "template_id"
+      },
+
+      "request_delay_ms": 200
+    }
+  },
+  "mappings": {}
+}
