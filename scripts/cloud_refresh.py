@@ -30,6 +30,17 @@ def utc_now() -> str:
 
 
 def collect_platform(config: dict) -> tuple[list[dict], int]:
+    missing = []
+    authentication = config.get("authentication", {})
+    if authentication.get("type") == "api_key" and not os.getenv(authentication.get("key_env", "")):
+        missing.append(authentication.get("key_env"))
+    for value in config.get("defaults", {}).get("headers", {}).values():
+        if isinstance(value, str) and value.startswith("{{") and value.endswith("}}"):
+            env_name = value[2:-2]
+            if not os.getenv(env_name):
+                missing.append(env_name)
+    if missing:
+        raise RuntimeError(f"missing platform credentials: {', '.join(sorted(set(missing)))}")
     workflows = config.get("workflows", {})
     workflow = next(iter(workflows.values()), {})
     endpoint = workflow.get("list_endpoint")
@@ -134,16 +145,16 @@ def run() -> None:
                 logger.exception("Collection failed for platform %s", platform_id)
                 failures.append(platform_id)
         evidence = upsert_matching_evidence(connection)
-        if failures:
-            raise RuntimeError(f"platform refresh failures: {', '.join(failures)}")
+        status = "partial" if failures else "success"
+        error = f"platform refresh failures: {', '.join(failures)}" if failures else None
         connection.execute(
             """UPDATE pipeline_runs SET finished_at=?, status=?, campaigns_seen=?,
-               candidates_seen=?, documents_changed=? WHERE run_id=?""",
-            (utc_now(), "success", campaigns, candidates, documents, run_id),
+               candidates_seen=?, documents_changed=?, error=? WHERE run_id=?""",
+            (utc_now(), status, campaigns, candidates, documents, error, run_id),
         )
         connection.commit()
-        logger.info("refresh complete: campaigns=%d candidates=%d documents=%d evidence=%d",
-                    campaigns, candidates, documents, evidence)
+        logger.info("refresh complete: status=%s campaigns=%d candidates=%d documents=%d evidence=%d",
+                    status, campaigns, candidates, documents, evidence)
     except Exception as error:
         connection.execute(
             "UPDATE pipeline_runs SET finished_at=?, status=?, error=? WHERE run_id=?",
