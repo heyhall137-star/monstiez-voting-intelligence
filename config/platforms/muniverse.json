@@ -106,6 +106,7 @@
     },
 
     "candidate": {
+      "records": "$.candidates",
       "source_id": "$.candidateSeq",
       "name": [
         "$.nameEn",
@@ -125,3 +126,4 @@
     }
   }
 }
+

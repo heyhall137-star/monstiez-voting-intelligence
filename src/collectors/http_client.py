@@ -36,6 +36,10 @@ class APIClient:
                 )
 
             self.headers[header_name] = api_key
+        for header_name, header_value in list(self.headers.items()):
+            if isinstance(header_value, str) and header_value.startswith("{{") and header_value.endswith("}}"):
+                env_name = header_value[2:-2]
+                self.headers[header_name] = os.getenv(env_name, header_value)
         self.timeout = 30.0
 
     def request(
@@ -104,3 +108,4 @@ class APIClient:
             response.raise_for_status()
 
             return response.json()
+
