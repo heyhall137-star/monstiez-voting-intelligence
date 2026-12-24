@@ -45,7 +45,7 @@ def _freshness(connection: Any) -> dict[str, Any] | None:
     cursor = connection.execute(
         """SELECT run_id, finished_at, status, campaigns_seen, candidates_seen,
                   documents_changed, error FROM pipeline_runs
-           WHERE status = 'success' ORDER BY finished_at DESC LIMIT 1"""
+           WHERE status IN ('success', 'partial') ORDER BY finished_at DESC LIMIT 1"""
     )
     row = cursor.fetchone()
     if not row:
