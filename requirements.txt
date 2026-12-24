@@ -7,3 +7,6 @@ tenacity
 orjson
 beautifulsoup4
 lxml
+turso_serverless
+pytest
+
